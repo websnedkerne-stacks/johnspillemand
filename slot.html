@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slots & Matematik – John Spillemand</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="slot-body">
+
+<header class="site-header">
+    <div class="logo">JOHN SPILLEMAND</div>
+    <nav class="main-nav">
+        <a href="index.html">Forside</a>
+        <a href="slot.html" class="active">Slots & Matematik</a>
+        <a href="#">Unge</a>
+        <a href="#">Forældre</a>
+        <a href="#">Undervisere</a>
+        <a href="#" class="help-btn">Få hjælp</a>
+    </nav>
+</header>
+
+<main class="slot-main">
+    <section class="slot-hero">
+        <div>
+            <h1>Slotmaskinen: Kan du slå matematikken?</h1>
+            <p>
+                Prøv at spille som John Spillemand – og se, hvordan tallene udvikler sig over tid.  
+                Hver gang du trykker SPIN, viser vi både gevinsten og den skjulte matematik bag.
+            </p>
+        </div>
+    </section>
+
+    <section class="slot-layout">
+        <!-- JOHN PANEL -->
+        <aside class="john-panel">
+            <div class="john-avatar">
+                <!-- Her kan du senere indsætte en rigtig illustration -->
+                <div class="john-face">JS</div>
+            </div>
+            <div class="speech-bubble" id="johnSpeech">
+                “Lad os se, om jeg kan snyde systemet… eller om systemet snyder mig.”
+            </div>
+        </aside>
+
+        <!-- SLOT MACHINE -->
+        <section class="machine-panel">
+            <div class="machine-frame">
+                <div class="machine-header">John Spillemands Slot</div>
+
+                <div class="reels">
+                    <div class="reel" id="reel1">🍒</div>
+                    <div class="reel" id="reel2">🍒</div>
+                    <div class="reel" id="reel3">🍒</div>
+                </div>
+
+                <div class="controls">
+                    <div class="control-row">
+                        <span>Saldo:</span>
+                        <span id="balance">100</span><span> kr</span>
+                    </div>
+                    <div class="control-row">
+                        <span>Indsats pr. spin:</span>
+                        <button id="betMinus">-</button>
+                        <span id="bet">5</span><span> kr</span>
+                        <button id="betPlus">+</button>
+                    </div>
+                    <div class="buttons-row">
+                        <button id="spinBtn" class="primary-btn">SPIN</button>
+                        <button id="simulateBtn" class="secondary-btn">Simulér 100 spins</button>
+                    </div>
+                    <div class="last-result" id="lastResult">
+                        Klar til at spinne.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MATH PANEL -->
+        <aside class="math-panel">
+            <h2>Matematikken bag</h2>
+            <p>Denne slotmaskine har faste sandsynligheder og gevinster. Her kan du se, hvordan det ser ud i tal.</p>
+
+            <div class="math-stat">
+                <span>Teoretisk RTP (Return To Player):</span>
+                <strong id="rtpTheo">–</strong>
+            </div>
+            <div class="math-stat">
+                <span>Antal spins:</span>
+                <strong id="spinCount">0</strong>
+            </div>
+            <div class="math-stat">
+                <span>Samlet indsats:</span>
+                <strong id="totalBet">0</strong><span> kr</span>
+            </div>
+            <div class="math-stat">
+                <span>Samlet udbetaling:</span>
+                <strong id="totalWin">0</strong><span> kr</span>
+            </div>
+            <div class="math-stat">
+                <span>Din faktiske RTP:</span>
+                <strong id="rtpReal">0%</strong>
+            </div>
+
+            <div class="math-note">
+                RTP viser, hvor mange procent af indsatsen, der i gennemsnit kommer retur til spilleren over <em>meget mange</em> spins.  
+                Ligger din faktiske RTP tæt på eller under den teoretiske? Og hvordan føles det i kroppen?
+            </div>
+        </aside>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2025 John Spillemand – Slots & Matematik</p>
+</footer>
+
+<script src="slot.js"></script>
+</body>
+</html>
