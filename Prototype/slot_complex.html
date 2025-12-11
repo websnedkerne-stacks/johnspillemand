@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online-slotten – John Spillemand</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="slot-body">
+
+<header class="site-header">
+    <div class="logo">JOHN SPILLEMAND</div>
+    <nav class="main-nav">
+        <a href="index.html">Forside</a>
+        <a href="forstaa-spillet.html">Forstå spillet</a>
+        <a href="test-dine-vaner.html">Test dine vaner</a>
+        <a href="redskaber.html">Redskaber til unge</a>
+        <a href="foraeldre.html">Til forældre</a>
+        <a href="undervisere.html">Til undervisere</a>
+        <a href="hjaelp.html" class="help-btn">Få hjælp</a>
+    </nav>
+</header>
+
+<main class="slot-main">
+    <section class="slot-hero">
+        <div>
+            <h1>Online-slotten: sådan snydes din hjerne</h1>
+            <p>
+                Denne maskine ligner de “rigtige” online-slots: mange symboler, flot grafik og masser
+                af “næsten-gevinst”. Matematikken er stadig imod dig – men designet får det til at føles anderledes.
+            </p>
+        </div>
+    </section>
+
+    <section class="slot-complex-layout">
+        <!-- MASKINEN -->
+        <section class="complex-machine">
+            <div class="complex-header">
+                Online-slotten
+                <span class="complex-subtitle">Inspireret af rigtige casino-spil</span>
+            </div>
+
+            <div class="complex-grid" id="complexGrid">
+                <!-- 5 x 5 = 25  .complex-cell -->
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+                <div class="complex-cell"></div>
+            </div>
+
+            <div class="complex-controls">
+                <div class="control-row">
+                    <span>Saldo:</span>
+                    <span id="balance2">100</span><span> kr</span>
+                </div>
+                <div class="control-row">
+                    <span>Indsats pr. spin:</span>
+                    <button id="bet2Minus">-</button>
+                    <span id="bet2">5</span><span> kr</span>
+                    <button id="bet2Plus">+</button>
+                </div>
+                <div class="buttons-row">
+                    <button id="spin2Btn" class="primary-btn">SPIN</button>
+                    <button id="simulate2Btn" class="secondary-btn">Simulér 100 spins</button>
+                </div>
+                <div class="last-result" id="lastResult2">
+                    Klar til at spinne.
+                </div>
+            </div>
+        </section>
+
+        <!-- INFO / LÆRING -->
+        <aside class="complex-info">
+            <div class="john-panel">
+                <div class="john-avatar">
+                    <div class="john-face">JS</div>
+                </div>
+                <div class="speech-bubble" id="johnSpeech2">
+                    “Wow, det her ser meget federe ud end skolens kedelige maskine…”
+                </div>
+            </div>
+
+            <div class="teacher-box">
+                <h2>Lærerens kommentar</h2>
+                <p id="teacherSpeech">
+                    Læg mærke til, hvor ofte du er “tæt på” med to ens symboler på række.
+                    Det føles som om du næsten vandt – men i matematikken tæller det stadig som et fuldt tab.
+                </p>
+            </div>
+
+            <div class="math-panel complex-math-panel">
+                <h3>Tal bag den flotte grafik</h3>
+
+                <div class="math-stat">
+                    <span>Teoretisk RTP (estimat):</span>
+                    <strong id="rtpTheo2">–</strong>
+                </div>
+                <div class="math-stat">
+                    <span>Antal spins:</span>
+                    <strong id="spinCount2">0</strong>
+                </div>
+                <div class="math-stat">
+                    <span>Samlet indsats:</span>
+                    <strong id="totalBet2">0</strong><span> kr</span>
+                </div>
+                <div class="math-stat">
+                    <span>Samlet udbetaling:</span>
+                    <strong id="totalWin2">0</strong><span> kr</span>
+                </div>
+                <div class="math-stat">
+                    <span>Din faktiske RTP:</span>
+                    <strong id="rtpReal2">0%</strong>
+                </div>
+                <div class="math-stat">
+                    <span>“Næsten-gevinst” hændelser:</span>
+                    <strong id="nearMissCount">0</strong>
+                </div>
+
+                <div class="math-note">
+                    En “næsten-gevinst” er fx to ens symboler på række, hvor den tredje lige ved siden af er forkert.
+                    De føles som om du var tæt på – men de ændrer ikke sandsynligheden.
+                </div>
+            </div>
+        </aside>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2025 John Spillemand – Online-slotten</p>
+</footer>
+
+<script src="slot_complex.js"></script>
+</body>
+</html>

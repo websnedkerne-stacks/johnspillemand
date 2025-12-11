@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redskaber til unge – John Spillemand</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">JOHN SPILLEMAND</div>
+    <nav class="main-nav">
+        <a href="index.html">Forside</a>
+        <a href="forstaa-spillet.html">Forstå spillet</a>
+        <a href="test-dine-vaner.html">Test dine vaner</a>
+        <a href="redskaber.html" class="active">Redskaber til unge</a>
+        <a href="#">Til forældre</a>
+        <a href="#">Til undervisere</a>
+        <a href="#fa-hjaelp" class="help-btn">Få hjælp</a>
+    </nav>
+</header>
+
+<main class="tools-page">
+
+    <!-- Intro -->
+    <section class="tools-intro">
+        <h1>Redskaber til unge</h1>
+        <p>
+            Her finder du konkrete værktøjer, støtte og viden, der kan hjælpe dig med at forstå og håndtere dine spillevaner.
+        </p>
+    </section>
+
+    <!-- Officielle værktøjer -->
+    <section class="tools-section">
+        <div class="section-header">
+            <h2>Officielle værktøjer</h2>
+            <p>
+                Her er de vigtigste steder, hvor du kan få hjælp eller tage kontrol over dit spil.
+            </p>
+        </div>
+
+        <div class="card-grid">
+            <!-- Rofus -->
+            <article class="tool-card tool-card-clickable" onclick="window.open('https://rofus.dk','_blank')">
+                <div class="tool-card-header">
+                    <div class="tool-logo-wrapper square-logo">
+                        <!-- Udskift src med rigtig filsti når du har logoet -->
+                        <img src="img/rofus-logo.png" alt="Rofus" class="tool-logo">
+                    </div>
+                    <h3>Rofus</h3>
+                </div>
+                <p>
+                    Udeluk dig selv fra alt spil i Danmark – fuldstændigt anonymt og gratis.
+                    En hurtig måde at skabe afstand til spil, hvis det fylder for meget.
+                </p>
+                <a href="https://rofus.dk" target="_blank" class="primary-link">
+                    Besøg Rofus
+                </a>
+            </article>
+
+            <!-- Spillemyndigheden -->
+            <article class="tool-card tool-card-clickable" onclick="window.open('https://www.spillemyndigheden.dk','_blank')">
+                <div class="tool-card-header">
+                    <div class="tool-logo-wrapper square-logo">
+                        <img src="img/spillemyndigheden-logo.png" alt="Spillemyndigheden" class="tool-logo">
+                    </div>
+                    <h3>Spillemyndigheden</h3>
+                </div>
+                <p>
+                    Læs fakta om spil, regler og ansvarligt spil.
+                    Her kan du også finde vej til hjælpemuligheder og klagemuligheder.
+                </p>
+                <a href="https://www.spillemyndigheden.dk" target="_blank" class="primary-link">
+                    Besøg Spillemyndigheden
+                </a>
+            </article>
+
+            <!-- Find behandling tæt på dig -->
+            <article class="tool-card tool-card-clickable" onclick="window.open('https://www.spillemyndigheden.dk/da/behandling','_blank')">
+                <div class="tool-card-header">
+                    <div class="tool-logo-wrapper square-logo">
+                        <img src="img/behandling-logo.png" alt="Find behandling" class="tool-logo">
+                    </div>
+                    <h3>Find behandling tæt på dig</h3>
+                </div>
+                <p>
+                    Gratis og anonym hjælp i hele Danmark – både fysisk og online.
+                    Her kan du få et overblik over steder, der tilbyder behandling for spilleproblemer.
+                </p>
+                <a href="https://www.spillemyndigheden.dk/da/behandling" target="_blank" class="primary-link">
+                    Se behandlingssteder
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Behandling i din region (kort-layout som karakter-siden) -->
+    <section class="tools-section">
+        <div class="section-header">
+            <h2>Behandling i din region</h2>
+            <p>
+                Alle disse steder tilbyder gratis behandling for unge og voksne med spilleproblemer.
+            </p>
+        </div>
+
+        <div class="card-grid">
+            <!-- Sjælland -->
+            <article class="tool-card region-card">
+                <div class="tool-card-header">
+                    <div class="tool-logo-wrapper">
+                        <img src="img/center-for-ludomani-logo.png" alt="Center for Ludomani" class="tool-logo">
+                    </div>
+                    <h3>Sjælland</h3>
+                </div>
+                <p class="region-name">Center for Ludomani</p>
+                <p>
+                    Specialiseret behandlingstilbud med fokus på unge og voksne med spilleproblemer.
+                </p>
+                <a href="https://www.ludomani.dk" target="_blank" class="secondary-link">
+                    Besøg Center for Ludomani
+                </a>
+            </article>
+
+            <!-- Midtjylland -->
+            <article class="tool-card region-card">
+                <div class="tool-card-header">
+                    <div class="tool-logo-wrapper">
+                        <img src="img/forskningsklinikken-logo.png" alt="Forskningsklinikken for Ludomani" class="tool-logo">
+                    </div>
+                    <h3>Midtjylland</h3>
+                </div>
+                <p class="region-name">Forskningsklinikken for Ludomani</p>
+                <p>
+                    Kombinerer behandling og forskning for at give den bedst mulige hjælp til unge spillere.
+                </p>
+                <a href="https://www.psykiatrien.rm.dk" target="_blank" class="secondary-link">
+                    Læs om tilbuddet
+                </a>
+            </article>
+
+            <!-- Fyn -->
+            <article class="tool-card region-card">
+                <div class="tool-card-header">
+                    <div class="tool-logo-wrapper">
+                        <img src="img/odense-misbrugscenter-logo.png" alt="Odense Misbrugscenter" class="tool-logo">
+                    </div>
+                    <h3>Fyn</h3>
+                </div>
+                <p class="region-name">Odense Misbrugscenter</p>
+                <p>
+                    Tilbyder samtaler og støtte til dig, der oplever, at spil fylder for meget i hverdagen.
+                </p>
+                <a href="#" class="secondary-link">
+                    Se mere om tilbuddet
+                </a>
+            </article>
+
+            <!-- Nordjylland -->
+            <article class="tool-card region-card">
+                <div class="tool-card-header">
+                    <div class="tool-logo-wrapper">
+                        <img src="img/aalborg-misbrugscenter-logo.png" alt="Aalborg Misbrugscenter" class="tool-logo">
+                    </div>
+                    <h3>Nordjylland</h3>
+                </div>
+                <p class="region-name">Aalborg Misbrugscenter</p>
+                <p>
+                    Gratis og anonym rådgivning og behandling for dig, der vil have hjælp til at ændre dine spillevaner.
+                </p>
+                <a href="#" class="secondary-link">
+                    Læs om behandling i Aalborg
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Få hjælp – kort over behandlingssteder -->
+    <section class="help-map-section" id="fa-hjaelp">
+        <div class="section-header">
+            <h2>Få hjælp tæt på dig</h2>
+            <p>
+                Her kan du se udvalgte steder i Danmark, hvor unge kan få gratis og anonym hjælp til spilleproblemer.
+                Klik på markørerne på kortet eller brug listen for at læse mere.
+            </p>
+        </div>
+
+        <div class="help-map-layout">
+            <!-- Kort -->
+            <div class="map-wrapper">
+                <!-- Udskift src med dit eget Google My Maps embed-link -->
+                <iframe
+                    src="https://www.google.com/maps/d/embed?mid=DIN_EGEN_MAP_ID"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    aria-label="Behandlingssteder for unge med spilleproblemer i Danmark">
+                </iframe>
+            </div>
+
+            <!-- Liste ved siden af kortet -->
+            <div class="map-location-list">
+                <h3>Steder på kortet</h3>
+                <ul>
+                    <li>
+                        <strong>Center for Ludomani</strong><br>
+                        Sjælland – specialiseret behandling for ludomani.<br>
+                        <a href="https://www.ludomani.dk" target="_blank">Læs mere</a>
+                    </li>
+                    <li>
+                        <strong>Forskningsklinikken for Ludomani</strong><br>
+                        Midtjylland – kombinerer forskning og behandling.<br>
+                        <a href="https://www.psykiatrien.rm.dk" target="_blank">Læs mere</a>
+                    </li>
+                    <li>
+                        <strong>Odense Misbrugscenter</strong><br>
+                        Fyn – rådgivning og behandling af spilleproblemer.<br>
+                        <a href="#" target="_blank">Læs mere</a>
+                    </li>
+                    <li>
+                        <strong>Aalborg Misbrugscenter</strong><br>
+                        Nordjylland – gratis hjælp til unge spillere.<br>
+                        <a href="#" target="_blank">Læs mere</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eget overblik / værktøj -->
+    <section class="overview-section">
+        <div class="overview-inner">
+            <div class="overview-text">
+                <h2>Hold styr på dine vaner</h2>
+                <p>
+                    Du kan lave dit eget system til at holde styr på, hvordan spil fylder i din hverdag.
+                    Daglige tjek-ind, følelser før og efter, og hvad der trigger dig.
+                </p>
+            </div>
+            <a href="dit-overblik.html" class="cta-btn">
+                Start dit overblik
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2025 John Spillemand – et univers om unge og gambling</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dit overblik – John Spillemand</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">JOHN SPILLEMAND</div>
+    <nav class="main-nav">
+        <a href="index.html">Forside</a>
+        <a href="forstaa-spillet.html">Forstå spillet</a>
+        <a href="test-dine-vaner.html">Test dine vaner</a>
+        <a href="redskaber.html">Redskaber til unge</a>
+        <a href="foraeldre.html">Til forældre</a>
+        <a href="undervisere.html">Til undervisere</a>
+        <a href="hjaelp.html" class="help-btn">Få hjælp</a>
+    </nav>
+</header>
+
+<main class="overview-main">
+    <section class="overview-hero">
+        <h1>Dit overblik</h1>
+        <p>
+            Her kan du lave dit eget, private overblik over spil i hverdagen. 
+            Dine svar bliver kun gemt i din egen browser (localStorage) og kan hjælpe dig med at se mønstre: 
+            hvor ofte du spiller, hvor meget du bruger – og hvordan du har det før og efter.
+        </p>
+    </section>
+
+    <section class="overview-grid">
+        <!-- FORM OG INPUT -->
+        <div class="overview-box">
+            <h2>Dagens tjek-ind</h2>
+            <p>Brug 1 minut på at registrere i dag. Jo oftere du gør det, jo tydeligere bliver mønstrene.</p>
+
+            <div class="overview-form-row">
+                <label for="ov-date">Dato</label>
+                <input type="date" id="ov-date">
+            </div>
+
+            <div class="overview-form-row">
+                <label for="ov-played">Har du spillet i dag?</label>
+                <select id="ov-played">
+                    <option value="nej">Nej</option>
+                    <option value="ja">Ja</option>
+                </select>
+            </div>
+
+            <div class="overview-small-row">
+                <div class="overview-form-row">
+                    <label for="ov-money">Penge brugt (kr)</label>
+                    <input type="number" id="ov-money" min="0" step="1" value="0">
+                </div>
+                <div class="overview-form-row">
+                    <label for="ov-time">Tid brugt (min)</label>
+                    <input type="number" id="ov-time" min="0" step="1" value="0">
+                </div>
+            </div>
+
+            <div class="overview-small-row">
+                <div class="overview-form-row">
+                    <label for="ov-feel-before">Følelse før spil</label>
+                    <select id="ov-feel-before">
+                        <option value="neutral">Neutral</option>
+                        <option value="glad">Glad</option>
+                        <option value="stresset">Stresset</option>
+                        <option value="ked">Ked af det</option>
+                        <option value="presset">Presset</option>
+                    </select>
+                </div>
+                <div class="overview-form-row">
+                    <label for="ov-feel-after">Følelse efter spil</label>
+                    <select id="ov-feel-after">
+                        <option value="neutral">Neutral</option>
+                        <option value="glad">Glad</option>
+                        <option value="lettet">Lettet</option>
+                        <option value="mere-stresset">Mere stresset</option>
+                        <option value="fortryder">Fortryder</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="overview-actions">
+                <button class="overview-btn overview-btn-primary" id="ov-save">Gem dagens tjek-ind</button>
+                <button class="overview-btn overview-btn-secondary" id="ov-clear">Nulstil alt data</button>
+            </div>
+
+            <div class="overview-log">
+                <h3>Seneste registreringer</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Dato</th>
+                            <th>Spil?</th>
+                            <th>Kr</th>
+                            <th>Min</th>
+                            <th>Før</th>
+                            <th>Efter</th>
+                        </tr>
+                    </thead>
+                    <tbody id="ov-log-body">
+                        <!-- udfyldes via JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- GRAF OG OPSUMMERING -->
+        <div class="overview-box">
+            <h2>Dit mønster</h2>
+            <p>Se hvordan spil fylder over de seneste dage.</p>
+
+            <ul class="overview-summary-list" id="ov-summary">
+                <!-- udfyldes via JS -->
+            </ul>
+
+            <div class="overview-chart">
+                <p style="font-size:0.86rem; margin-bottom:4px;">
+                    Søjlediagrammet viser penge brugt de seneste 7 dage.
+                </p>
+                <div class="chart-bars" id="ov-chart-bars">
+                    <!-- bars genereres i JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTNER/PLACEHOLDER-LOGOER -->
+    <section class="overview-partners">
+        <h2>Steder der kan hjælpe</h2>
+        <p style="font-size:0.9rem;">
+            Her er nogle af de steder, du kan møde fagfolk, der ved noget om spil og unge.
+        </p>
+        <div class="overview-partners-logos">
+            <img src="https://placehold.co/220x100?text=Rofus" alt="Rofus placeholder">
+            <img src="https://placehold.co/220x100?text=Spillemyndigheden" alt="Spillemyndigheden placeholder">
+            <img src="https://placehold.co/220x100?text=Behandling" alt="Behandlingssted placeholder">
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2025 John Spillemand – Unge & gambling</p>
+</footer>
+
+<script src="dit-overblik.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test dine vaner – John Spillemand</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">JOHN SPILLEMAND</div>
+    <nav class="main-nav">
+        <a href="index.html">Forside</a>
+        <a href="forstaa-spillet.html">Forstå spillet</a>
+        <a href="test-dine-vaner.html" class="active">Test dine vaner</a>
+        <a href="redskaber.html">Redskaber til unge</a>
+        <a href="foraeldre.html">Til forældre</a>
+        <a href="undervisere.html">Til undervisere</a>
+        <a href="hjaelp.html" class="help-btn">Få hjælp</a>
+    </nav>
+</header>
+
+<main class="page-main">
+    <section class="page-hero">
+        <h1>Test dine spillevaner</h1>
+        <p>
+            Et uformelt tjek inspireret af spørgsmål fra behandlingsverdenen og forskningsklinikken for ludomani. 
+            Det er ikke en diagnose – men en hjælp til at mærke efter, hvordan spil fylder i dit liv.
+        </p>
+    </section>
+
+    <section class="page-content habit-test">
+        <h2>Spørgsmål</h2>
+        <p>Besvar ærligt med “ja” eller “nej”.</p>
+
+        <form id="habitTestForm">
+            <div class="habit-question">
+                <p>1. Har du nogle gange spillet for flere penge, end du egentlig havde råd til?</p>
+                <label><input type="radio" name="q1" value="yes"> Ja</label>
+                <label><input type="radio" name="q1" value="no"> Nej</label>
+            </div>
+
+            <div class="habit-question">
+                <p>2. Har du løjet om, hvor meget du spiller for – fx over for venner, familie eller kæreste?</p>
+                <label><input type="radio" name="q2" value="yes"> Ja</label>
+                <label><input type="radio" name="q2" value="no"> Nej</label>
+            </div>
+
+            <div class="habit-question">
+                <p>3. Har du prøvet at vinde tabte penge tilbage ved at spille mere (“bare lige et par spil mere”)?</p>
+                <label><input type="radio" name="q3" value="yes"> Ja</label>
+                <label><input type="radio" name="q3" value="no"> Nej</label>
+            </div>
+
+            <div class="habit-question">
+                <p>4. Fylder tanker om spil meget i din hverdag – fx i skole, på arbejde eller når du er med venner?</p>
+                <label><input type="radio" name="q4" value="yes"> Ja</label>
+                <label><input type="radio" name="q4" value="no"> Nej</label>
+            </div>
+
+            <div class="habit-question">
+                <p>5. Har du haft svært ved at stoppe, selvom du havde besluttet dig for at lade være?</p>
+                <label><input type="radio" name="q5" value="yes"> Ja</label>
+                <label><input type="radio" name="q5" value="no"> Nej</label>
+            </div>
+
+            <div class="habit-question">
+                <p>6. Har spil skabt konflikter eller problemer i relationer, der betyder noget for dig?</p>
+                <label><input type="radio" name="q6" value="yes"> Ja</label>
+                <label><input type="radio" name="q6" value="no"> Nej</label>
+            </div>
+
+            <div class="habit-question">
+                <p>7. Har du brugt spil som en måde at slippe væk fra problemer, tanker eller svære følelser?</p>
+                <label><input type="radio" name="q7" value="yes"> Ja</label>
+                <label><input type="radio" name="q7" value="no"> Nej</label>
+            </div>
+
+            <button type="button" class="btn habit-btn" id="habitTestSubmit">Se dit resultat</button>
+        </form>
+
+        <div class="habit-result" id="habitResult" aria-live="polite"></div>
+
+        <div class="habit-note">
+            <p>
+                Testen kan pege på tendenser – men erstatter ikke en professionel vurdering. 
+                Hvis du bliver urolig over dit resultat, så tal med en voksen du stoler på, 
+                din læge eller en fagperson. Du kan også se vores side <a href="hjaelp.html">Få hjælp</a>.
+            </p>
+        </div>
+    </section>
+</main>
+
+
+<footer class="site-footer">
+    <p>© 2025 John Spillemand – Unge & gambling</p>
+</footer>
+<script>
+document.getElementById('habitTestSubmit').addEventListener('click', function () {
+    const form = document.getElementById('habitTestForm');
+    const resultEl = document.getElementById('habitResult');
+
+    const questions = ['q1','q2','q3','q4','q5','q6','q7'];
+    let yesCount = 0;
+
+    // Tjek at alle spørgsmål er besvaret
+    for (const name of questions) {
+        const checked = form.querySelector('input[name="' + name + '"]:checked');
+        if (!checked) {
+            resultEl.innerHTML = '<p>Besvar venligst alle spørgsmål, før du ser dit resultat.</p>';
+            resultEl.classList.add('habit-result-warning');
+            return;
+        }
+        if (checked.value === 'yes') yesCount++;
+    }
+
+    let headline = '';
+    let text = '';
+    let character = '';
+
+    // Tolkning inspireret af forskningsklinikken: 0–1, 2–3, 4+
+    if (yesCount <= 1) {
+        character = 'Fornuftige Finn';
+        headline = 'Dine vaner ligner mest hygge – men det er godt at være bevidst.';
+        text = `
+            Du har svaret “ja” til ${yesCount} spørgsmål. 
+            I vores univers minder du mest om <strong>${character}</strong> – den person, der begynder at forstå mekanismerne 
+            og holder spillet på afstand. 
+            Bliv gerne ved med at være nysgerrig på, hvordan spil er bygget op, så du ikke bliver snydt af følelser og “næsten gevinster”.
+        `;
+    } else if (yesCount <= 3) {
+        character = 'John Spillemand';
+        headline = 'Spillet fylder – men du har stadig mulighed for at ændre kurs.';
+        text = `
+            Du har svaret “ja” til ${yesCount} spørgsmål. 
+            I vores univers minder du mest om <strong>${character}</strong> – han spiller måske for meget, 
+            nogle gange for at passe ind eller fordi andre presser på. 
+            Det kan være et godt tidspunkt at tale med en ven, forælder eller lærer om, hvordan spil påvirker dig, 
+            og hvilke situationer der gør det sværest at lade være.
+        `;
+    } else if (yesCount <= 5) {
+        character = 'Score Karl';
+        headline = 'Spil fylder meget – og jagten på kick og anerkendelse kan koste dyrt.';
+        text = `
+            Du har svaret “ja” til ${yesCount} spørgsmål. 
+            Du minder om <strong>${character}</strong> – der jagter både gevinster og status, 
+            og som ofte spiller videre, selv når det gør ondt bagefter. 
+            Det er et tydeligt gult flag. Overvej stærkt at tage en snak med en voksen, 
+            eller nogen med faglig indsigt, om hvordan du kan få mere kontrol.
+        `;
+    } else {
+        character = 'Lokker Keld';
+        headline = 'Rødt flag – der er høj risiko for, at spillet har taget overhånd.';
+        text = `
+            Du har svaret “ja” til ${yesCount} spørgsmål. 
+            I universet ligner du mest <strong>${character}</strong> – ham der hele tiden vil satse stort, 
+            og som er let at lokke videre, selv når han har tabt meget. 
+            Det her er et rødt flag. Det betyder ikke, at du er “ødelagt”, men at det er vigtigt at tage det alvorligt. 
+            Tal med en professionel eller en rådgivning om gambling. Du kan starte på siden <a href="hjaelp.html">Få hjælp</a>.
+        `;
+    }
+
+    resultEl.classList.remove('habit-result-warning');
+    resultEl.innerHTML = `
+        <h3>${headline}</h3>
+        <p>${text}</p>
+        <p class="habit-small-note">
+            Testen er kun vejledende og kan ikke give en egentlig diagnose. 
+            Hvis du er i tvivl, så ræk ud efter hjælp – det er et tegn på styrke, ikke svaghed.
+        </p>
+    `;
+});
+</script>
+
+</body>
+</html>
